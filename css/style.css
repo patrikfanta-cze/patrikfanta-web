@@ -21,7 +21,7 @@
 }
 
 *, *::before, *::after { box-sizing: border-box; }
-html { scroll-behavior: smooth; scroll-padding-top: 76px; }
+html { scroll-behavior: smooth; scroll-padding-top: 76px; overflow-x: clip; } /* jinak mobil rozšíří stránku o natočený pás */
 body {
   margin: 0;
   background: var(--paper);
