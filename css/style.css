@@ -181,6 +181,7 @@ em { font-style: italic; color: var(--accent-text); }
 .tab.is-active { background: var(--on-dark); color: var(--ink); }
 
 .pricing { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1.4rem; align-items: stretch; }
+.pricing--dva { grid-template-columns: repeat(2, 1fr); }
 .pricing[hidden] { display: none; }
 .pricing.is-active { animation: fade .35s ease; }
 @keyframes fade { from { opacity: 0; transform: translateY(8px); } }

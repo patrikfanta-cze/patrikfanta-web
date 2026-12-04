@@ -25,7 +25,7 @@
   <link rel="preload" href="fonts/manrope-latin.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="fonts/fraunces-latin.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="css/fonts.css?v=21">
-  <link rel="stylesheet" href="css/style.css?v=25">
+  <link rel="stylesheet" href="css/style.css?v=24">
 
 </head>
 <body data-page="weby">
@@ -137,6 +137,7 @@
       <div class="tabs" role="tablist">
         <button class="tab is-active" role="tab" aria-selected="true" data-tab="tvorba">Tvorba</button>
         <button class="tab" role="tab" aria-selected="false" data-tab="sprava">Správa</button>
+        <button class="tab" role="tab" aria-selected="false" data-tab="rezervace">Rezervace</button>
       </div>
 
       <!-- Tvorba -->
@@ -235,12 +236,46 @@
         </article>
       </div>
 
+      <!-- Rezervace -->
+      <div class="pricing pricing--dva" data-panel="rezervace" role="tabpanel" hidden>
+        <article class="plan plan--featured">
+          <span class="plan__tag">K webu od vás</span>
+          <h3>Rezervace k webu</h3>
+          <p class="plan__desc">Rezervační systém napojený na váš web. Postavím ho zdarma.</p>
+          <p class="plan__price"><span>300</span> Kč / měsíc</p>
+          <p class="plan__market plan__market--plain">postavení zdarma, předplatné na 6 nebo 12 měsíců</p>
+          <ul>
+            <li>Postavení a napojení na web zdarma</li>
+            <li>První měsíc zdarma na úpravy a vychytání chyb</li>
+            <li>Pak předplatné na 6 nebo 12 měsíců</li>
+            <li>Kalendář a správa rezervací</li>
+            <li>Potvrzení e-mailem s QR kódem pro zrušení a platbu</li>
+          </ul>
+          <a href="#kontakt" class="btn" data-plan="Rezervace k webu">Poptat</a>
+        </article>
+
+        <article class="plan">
+          <h3>Rezervace samostatně</h3>
+          <p class="plan__desc">Rezervační systém bez nového webu, třeba k webu, který už máte.</p>
+          <p class="plan__price"><span>2 000</span> Kč</p>
+          <p class="plan__market plan__market--plain">jednorázově, v ceně předplatné na 6 měsíců</p>
+          <ul>
+            <li>Zřízení a spuštění na vaší doméně</li>
+            <li>V ceně předplatné na 6 měsíců</li>
+            <li>Pak 300 Kč měsíčně</li>
+            <li>Kalendář a správa rezervací</li>
+            <li>Potvrzení e-mailem s QR kódem pro zrušení a platbu</li>
+          </ul>
+          <a href="#kontakt" class="btn btn--ghost-light" data-plan="Rezervace samostatně">Poptat</a>
+        </article>
+      </div>
+
       <div class="extras">
         <div><span>Další podstránka</span><strong>1 100 Kč</strong></div>
         <div><span>Práce nad rámec balíčku</span><strong>1 000 Kč / hod</strong></div>
         <div><span>Doména a hosting</span><strong>dle skutečných nákladů</strong></div>
       </div>
-      <p class="note">Online rezervaci lze po dohodě přidat i k webové vizitce a firemnímu webu. Rezervace běží na vlastní doméně. <a href="https://demo.patrikfanta.cz/" target="_blank" rel="noopener">Vyzkoušejte si ukázku →</a></p>
+      <p class="note">Online rezervaci lze po dohodě přidat i k webové vizitce a firemnímu webu. Rezervace běží na vlastní doméně. Předplatné rezervačního systému se při výpovědi nevrací. <a href="https://demo.patrikfanta.cz/" target="_blank" rel="noopener">Vyzkoušejte si ukázku →</a></p>
       <p class="note">Nejsem plátce DPH — uvedené ceny jsou konečné. Ceny jsou orientační. Přesnou nabídku dostanete po krátké nezávazné konzultaci, vždy předem a písemně.</p>
     </div>
   </section>
@@ -409,6 +444,7 @@
           <select name="sluzba">
             <option>Nový web</option>
             <option>Správa webu</option>
+        <option>Rezervační systém</option>
             <option>Školení</option>
             <option>IT audit a konzultace</option>
             <option>Zatím nevím, poraďte</option>
@@ -439,6 +475,6 @@
 
 <!-- Anonymní měření návštěvnosti bez cookies (GoatCounter), skript hostovaný lokálně -->
 <script data-goatcounter="https://patrikfanta.stat.patrikfanta.cz/count" async src="js/count.js"></script>
-<script src="js/main.js?v=24"></script>
+<script src="js/main.js?v=25"></script>
 </body>
 </html>
