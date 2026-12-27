@@ -65,7 +65,8 @@ if (form) {
   document.querySelectorAll('[data-plan]').forEach(btn =>
     btn.addEventListener('click', () => {
       form.sluzba.value = serviceByPanel[btn.closest('.pricing').dataset.panel];
-      if (!form.zprava.value) form.zprava.value = `Mám zájem o balíček „${btn.dataset.plan}“.
+      // přepsat jen prázdnou zprávu nebo náš předvyplněný text, vlastní text zákazníka nechat
+      if (!form.zprava.value.trim() || /^Mám zájem o balíček „[^“]*“\.\s*$/.test(form.zprava.value)) form.zprava.value = `Mám zájem o balíček „${btn.dataset.plan}“.
 
 `;
     })
